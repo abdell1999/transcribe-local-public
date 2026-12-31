@@ -1,0 +1,8 @@
+TinyASR (Apache-2.0, ver LICENSE)
+Repositorio: https://github.com/dkaraush/tinyasr
+Commit: c2e03f26442ab2e4b9e14c3919a85eede2f86d84
+Archivos: web/tinyasr.wasm y web/tinyasr-relaxed.wasm (un hilo), sin modificar
+SHA-256:
+  feaf674f85b66ff80243397f3c10f103d5eef92ffae277490601ea45af2eb0e7  tinyasr.wasm
+  02f5b68c069a71596817992adfdfeb1657e979b39fdb9463c48ecbef7acf1e1d  tinyasr-relaxed.wasm
+Los modelos (revisión fija en app/utils/tinyasrFiles.ts) deben ser compatibles con este commit.
